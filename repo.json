@@ -1,0 +1,14 @@
+{
+  "name": "human-positive-evidence-principal-kind-gate",
+  "description": "A deny-by-default human classifier that positively excludes AI personas holding first-class directory accounts from human-only execution paths",
+  "topics": [
+    "agent-identity",
+    "deny-by-default",
+    "authorization",
+    "directory-security",
+    "fail-closed",
+    "ai-persona"
+  ],
+  "visibility": "public",
+  "homepage": ""
+}

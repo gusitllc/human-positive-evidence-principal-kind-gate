@@ -1,0 +1,27 @@
+{
+  "name": "human-positive-evidence-principal-kind-gate",
+  "version": "1.0.0",
+  "description": "Defensive-publication reference implementation: A deny-by-default human classifier that positively excludes AI personas holding first-class directory accounts from human-only execution paths",
+  "license": "AGPL-3.0-or-later",
+  "private": false,
+  "type": "module",
+  "author": "Gustavo Assuncao, PhD (Gus IT LLC)",
+  "homepage": "https://github.com/gusitllc/human-positive-evidence-principal-kind-gate",
+  "keywords": [
+    "agent identity",
+    "deny-by-default",
+    "principal kind",
+    "human classifier",
+    "fail-closed authorization",
+    "AI persona",
+    "directory gating",
+    "non-human principal"
+  ],
+  "scripts": {
+    "start": "node src/example.js",
+    "test": "node src/example.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

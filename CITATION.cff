@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you reference this defensive publication, please cite it as below."
+title: "Human-Positive-Evidence Principal-Kind Gate for Agent Execution Channels"
+abstract: >-
+  This defensive publication discloses a fail-closed authorization mechanism that treats an AI persona holding a real, enabled directory account as a first-class principal kind which must be positively excluded from human-only execution channels. Where conventional identity gating asks only whether an account exists and is enabled, the disclosed classifier asserts the label "human" only on positive evidence: guest, persona-named, and service-pattern principals are excluded first; then a human verdict requires either an explicit human-UPN allowlist hit, or a trusted directory userType of Member together with a non-empty employeeType. Every other case — unknown userType, empty employeeType, disabled trust, unreachable source, stale mirror — resolves to a non-human "unknown" kind and the gate fails closed. The mirror never defaults an absent kind to human, and a require-human-for-execution flag produces a distinct persona-not-permitted denial orthogonal to the capability gate. A boot-time assertion refuses to arm enforcement without positive-evidence configuration. Publication establishes dated public prior art over the mechanism. Published 2026-07-03 to establish dated public prior art.
+type: report
+authors:
+  - family-names: "Assuncao"
+    given-names: "Gustavo"
+    affiliation: "Gus IT LLC (Florida, USA)"
+version: "1.0"
+date-released: "2026-07-03"
+license: AGPL-3.0-or-later
+keywords:
+  - agent identity
+  - deny-by-default
+  - principal kind
+  - human classifier
+  - fail-closed authorization
+  - AI persona
+  - directory gating
+  - non-human principal
+repository-code: "https://github.com/gusitllc/human-positive-evidence-principal-kind-gate"
